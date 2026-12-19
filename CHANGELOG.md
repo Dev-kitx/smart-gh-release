@@ -27,6 +27,13 @@ All notable changes to this project will be documented in this file.
 
 
 
+
+## [v0.6.13] - 2026-12-19
+
+### 🔧 Maintenance
+
+- **deps**: group dependabot updates with latest versions (#86) ([befa854](https://github.com/Dev-kitx/smart-gh-release/commit/befa8540e2c8c1928a13ee3cf2147f000251152d)) by @aakashbasa
+
 ## [v0.6.12] - 2026-11-26
 
 ### 🔧 Maintenance
